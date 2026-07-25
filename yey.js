@@ -60,7 +60,7 @@ const bottomContents = [
     <p><span class="color-change" style="color:#FFFFF"><span class="underline-markdown" style="text-decoration-line:underline;">Taken, I love my gf so much ♡</span></span></p>
     <p>Agender, Asexual n demiromantic </p>
     <p>Neurodivergent + SP/ENG/FR </p>
-    <p> ⊹  ⁺ INTP  TiNe 6w5 ⠀ ⊹ ̇sp/sx 694 ELVF True neutral,⠀ ⊹ ⠀ ̇  Melancholic-Sanguine, RCUAI ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ </p>
+    <p> ⊹  ⁺ INTP  TiNe 6w5 ⠀ ⊹ ̇sp/sx 694 ELFV True neutral,⠀ ⊹ ⠀ ̇  Melancholic-Sanguine, RCUAI ♡ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ </p>
    
     `,
     
